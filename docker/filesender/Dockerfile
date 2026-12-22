@@ -5,7 +5,7 @@ FROM php:8.5.12-fpm-alpine3.24 AS builder
 
 # Arguments de build
 ARG FILESENDER_VERSION=3.16
-ARG SIMPLESAMLPHP_VERSION=2.5.2
+ARG SIMPLESAMLPHP_VERSION=2.5.6
 
 # Installation des dépendances de build
 RUN apk add --no-cache --virtual .build-deps \
